@@ -2,8 +2,7 @@
 
 ## Table of Contents
 1. [Introduction](#1-introduction)
-   - 1.1 [Product Name: ZoomCart](#11-product-name-zoomcart)
-   - 1.2 [Objective](#12-objective)
+   - 1.1 [Objective](#11-objective)
 
 2. [Features](#2-features)
    - 2.1 [User Authentication](#21-user-authentication)
@@ -32,8 +31,7 @@
    - 5.2 [Butcher Shop Owner](#52-butcher-shop-owner)
 
 ## 1. Introduction
-### 1.1 Product Name: ZoomCart
-### 1.2 Objective
+### 1.1 Objective
 To create an online ordering solution for local butcher shops to streamline order management and enhance customer experience.
 
 ## 2. Features
